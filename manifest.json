@@ -1,0 +1,9 @@
+{
+	"id": "web-to-note",
+	"name": "Web to Note",
+	"version": "0.0.2",
+	"minAppVersion": "1.0.0",
+	"description": "Automatically fetches webpage content for notes tagged with clip/fetch. Extracts readable content and converts to Markdown.",
+	"author": "ahlert",
+	"isDesktopOnly": true
+}
